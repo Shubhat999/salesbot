@@ -1,0 +1,12 @@
+[project]
+name = "salesbot"
+version = "2.0.0"
+description = "SalesBot — AI Lead Capture Assistant"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.5",
+    "uvicorn[standard]==0.32.1",
+    "openai==1.57.0",
+    "pydantic==2.10.3",
+    "python-dotenv==1.0.1",
+]
